@@ -1,6 +1,8 @@
 *This project has been created as part of the 42 curriculum by aslimani, tmalpert.*
 
-# Pac-Man
+<p align="center">
+  <img src="docs/assets/Pac-Man.png" alt="Pac-Man" width="100%">
+</p>
 
 ## Table of contents
 
@@ -30,7 +32,7 @@ the best scores are saved between games.
 
 ### Project Preview
 <p align="center">
-  <img src="docs_assets/pacman_preview.gif" width="50%" alt="project preview">
+  <img src="docs/assets/pacman_preview.gif" width="50%" alt="project preview">
 </p>
 
 ## Instructions
